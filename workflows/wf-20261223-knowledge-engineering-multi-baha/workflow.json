@@ -1,0 +1,329 @@
+{
+  "id": "wf-20261223-knowledge-engineering-multi-baha",
+  "title": "Knowledge engineering multi-bahasa",
+  "description": "Tambahkan knowledge base terkait architecture, code standard, review, commit, PR, dll. Multi language: go, nextjs, rust, swift, flutter, dll. Ikuti standard yang sesuai.",
+  "profile": "quick",
+  "domain": "general",
+  "status": "completed",
+  "stage": "evaluation",
+  "iteration": 1,
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Pulihkan & selaraskan standar general lama",
+      "description": "konvensi-kerja, teknis, keamanan-privasi, glosarium; perbaiki nama domain dan pindahkan detail commit/PR/branch ke dokumen T2",
+      "depends_on": [],
+      "covers": [
+        "FR-3",
+        "NFR-1"
+      ],
+      "acceptance": "4 dokumen ada di general dan ref-nya valid",
+      "status": "done",
+      "notes": "4 dokumen dipulihkan (tetap draft); ref invitation → invitations",
+      "updated_at": "2026-12-22T17:43:57.248Z"
+    },
+    {
+      "id": "T2",
+      "title": "Tulis dokumen proses engineering",
+      "description": "architecture, code-standard, code-review, commit, pull-request, branching-release, testing, adr, ci-cd",
+      "depends_on": [
+        "T1"
+      ],
+      "covers": [
+        "FR-1",
+        "NFR-1",
+        "NFR-2"
+      ],
+      "acceptance": "AC-1 lulus untuk 9 topik",
+      "status": "done",
+      "notes": "9 dokumen proposed",
+      "updated_at": "2026-12-22T17:43:58.788Z"
+    },
+    {
+      "id": "T3",
+      "title": "Tulis standar per bahasa",
+      "description": "go, typescript, nextjs, rust, swift, flutter, kotlin, python",
+      "depends_on": [
+        "T2"
+      ],
+      "covers": [
+        "FR-2",
+        "NFR-2"
+      ],
+      "acceptance": "AC-2 lulus untuk 8 dokumen",
+      "status": "done",
+      "notes": "8 dokumen proposed",
+      "updated_at": "2026-12-22T17:45:32.284Z"
+    },
+    {
+      "id": "T4",
+      "title": "Tulis review rules per bahasa",
+      "description": "go, typescript+nextjs, rust, swift, dart, kotlin, python; pasang starter rules general",
+      "depends_on": [
+        "T3"
+      ],
+      "covers": [
+        "FR-4"
+      ],
+      "acceptance": "AC-4 lulus dan rules termuat di yuyuid review rules list",
+      "status": "done",
+      "notes": "45 rule bahasa (36 otomatis), 42 pasang contoh lulus",
+      "updated_at": "2026-12-22T17:47:05.528Z"
+    },
+    {
+      "id": "T5",
+      "title": "Tulis indeks general",
+      "description": "Peta topik ke dokumen",
+      "depends_on": [
+        "T4"
+      ],
+      "covers": [
+        "FR-5"
+      ],
+      "acceptance": "AC-5 lulus",
+      "status": "done",
+      "notes": "",
+      "updated_at": "2026-12-22T17:47:05.967Z"
+    },
+    {
+      "id": "T6",
+      "title": "Verifikasi seluruh acceptance criteria",
+      "description": "Skrip ref, URL, pencarian, pattern, dan deteksi domain",
+      "depends_on": [
+        "T5"
+      ],
+      "covers": [
+        "NFR-2",
+        "NFR-3",
+        "NFR-4"
+      ],
+      "acceptance": "AC-1..AC-7 punya bukti di execution-log",
+      "status": "done",
+      "notes": "AC-1..AC-7 diperiksa",
+      "updated_at": "2026-12-22T17:47:39.624Z"
+    }
+  ],
+  "approval": {
+    "decision": "approve",
+    "approver": "yudi",
+    "notes": "",
+    "method": "elicitation",
+    "evidence": "elicitation form",
+    "at": "2026-12-22T17:41:42.839Z",
+    "iteration": 1
+  },
+  "approval_requests": [
+    {
+      "to": [
+        "yuyuid.id12@gmail.com"
+      ],
+      "message_id": "<73019cee-fe66-4ad6-7637-336e916e0e5f@gmail.com>",
+      "at": "2026-12-22T17:41:34.355Z"
+    }
+  ],
+  "verdicts": {
+    "approval": {
+      "verdict": "approve",
+      "notes": "",
+      "at": "2026-12-22T17:41:42.839Z",
+      "iteration": 1
+    },
+    "evaluation": {
+      "verdict": "done",
+      "notes": "7/7 AC terpenuhi",
+      "at": "2026-12-22T17:47:40.167Z",
+      "iteration": 1
+    }
+  },
+  "history": [
+    {
+      "at": "2026-12-22T17:39:19.035Z",
+      "type": "start",
+      "stage": "initiation",
+      "detail": "Knowledge engineering multi-bahasa (profil quick, domain general)"
+    },
+    {
+      "at": "2026-12-22T17:39:23.267Z",
+      "type": "artifact",
+      "stage": "initiation",
+      "detail": "context.md"
+    },
+    {
+      "at": "2026-12-22T17:39:23.431Z",
+      "type": "advance",
+      "stage": "initiation",
+      "detail": "initiation → requirements: Konteks, sumber, dan asumsi tercatat"
+    },
+    {
+      "at": "2026-12-22T17:39:23.595Z",
+      "type": "artifact",
+      "stage": "requirements",
+      "detail": "requirements.md"
+    },
+    {
+      "at": "2026-12-22T17:39:23.751Z",
+      "type": "advance",
+      "stage": "requirements",
+      "detail": "requirements → planning: 5 FR, 4 NFR, 7 AC"
+    },
+    {
+      "at": "2026-12-22T17:39:23.906Z",
+      "type": "artifact",
+      "stage": "planning",
+      "detail": "plan.md"
+    },
+    {
+      "at": "2026-12-22T17:39:24.042Z",
+      "type": "tasks",
+      "stage": "planning",
+      "detail": "6 task disimpan"
+    },
+    {
+      "at": "2026-12-22T17:39:24.178Z",
+      "type": "advance",
+      "stage": "planning",
+      "detail": "planning → documentation: 6 task berurutan"
+    },
+    {
+      "at": "2026-12-22T17:39:24.310Z",
+      "type": "artifact",
+      "stage": "documentation",
+      "detail": "spec.md"
+    },
+    {
+      "at": "2026-12-22T17:39:24.449Z",
+      "type": "advance",
+      "stage": "documentation",
+      "detail": "documentation → approval: Spec dan desain ringkas siap"
+    },
+    {
+      "at": "2026-12-22T17:39:24.583Z",
+      "type": "artifact",
+      "stage": "approval",
+      "detail": "approval-request.md"
+    },
+    {
+      "at": "2026-12-22T17:41:34.355Z",
+      "type": "approval_request",
+      "stage": "approval",
+      "detail": "dikirim ke yuyuid.id12@gmail.com"
+    },
+    {
+      "at": "2026-12-22T17:41:42.839Z",
+      "type": "approval",
+      "stage": "approval",
+      "detail": "approve oleh yudi (elicitation)"
+    },
+    {
+      "at": "2026-12-22T17:41:42.839Z",
+      "type": "advance",
+      "stage": "approval",
+      "detail": "approval → execution"
+    },
+    {
+      "at": "2026-12-22T17:43:56.422Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T1 → in_progress"
+    },
+    {
+      "at": "2026-12-22T17:43:57.248Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T1 → done: 4 dokumen dipulihkan (tetap draft); ref invitation → invitations"
+    },
+    {
+      "at": "2026-12-22T17:43:57.378Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T2 → in_progress"
+    },
+    {
+      "at": "2026-12-22T17:43:58.788Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T2 → done: 9 dokumen proposed"
+    },
+    {
+      "at": "2026-12-22T17:45:30.969Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T3 → in_progress"
+    },
+    {
+      "at": "2026-12-22T17:45:32.284Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T3 → done: 8 dokumen proposed"
+    },
+    {
+      "at": "2026-12-22T17:46:38.705Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T4 → in_progress"
+    },
+    {
+      "at": "2026-12-22T17:47:05.528Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T4 → done: 45 rule bahasa (36 otomatis), 42 pasang contoh lulus"
+    },
+    {
+      "at": "2026-12-22T17:47:05.663Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T5 → in_progress"
+    },
+    {
+      "at": "2026-12-22T17:47:05.967Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T5 → done"
+    },
+    {
+      "at": "2026-12-22T17:47:06.107Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T6 → in_progress"
+    },
+    {
+      "at": "2026-12-22T17:47:39.624Z",
+      "type": "task",
+      "stage": "execution",
+      "detail": "T6 → done: AC-1..AC-7 diperiksa"
+    },
+    {
+      "at": "2026-12-22T17:47:39.768Z",
+      "type": "artifact",
+      "stage": "execution",
+      "detail": "execution-log.md"
+    },
+    {
+      "at": "2026-12-22T17:47:39.898Z",
+      "type": "advance",
+      "stage": "execution",
+      "detail": "execution → evaluation: Semua task selesai dan diverifikasi"
+    },
+    {
+      "at": "2026-12-22T17:47:40.034Z",
+      "type": "artifact",
+      "stage": "evaluation",
+      "detail": "evaluation.md"
+    },
+    {
+      "at": "2026-12-22T17:47:40.167Z",
+      "type": "verdict",
+      "stage": "evaluation",
+      "detail": "done: 7/7 AC terpenuhi"
+    },
+    {
+      "at": "2026-12-22T17:47:40.167Z",
+      "type": "complete",
+      "stage": "evaluation",
+      "detail": "7/7 AC terpenuhi"
+    }
+  ],
+  "created_at": "2026-12-22T17:39:19.032Z",
+  "updated_at": "2026-12-22T17:47:40.167Z",
+  "rev": 29
+}
